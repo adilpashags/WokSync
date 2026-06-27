@@ -1,0 +1,297 @@
+/* ===== RESET ===== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+
+body {
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+
+  background: linear-gradient(
+    135deg,
+    #b8860b,
+    #d4a017,
+    #ffd54f
+  );
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* ===== MAIN CONTAINER ===== */
+
+.app-container {
+  width: 900px;
+  max-width: 95%;
+}
+
+.header {
+  text-align: center;
+  color: white;
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  font-size: 4rem;
+  font-weight: 700;
+}
+
+.header p {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* ===== FORM CARD ===== */
+
+.task-form {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  border-radius: 25px;
+  padding: 30px;
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, .2);
+}
+
+/* ===== INPUT SECTION ===== */
+
+.input-group {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.input-group input {
+  flex: 1;
+  height: 65px;
+
+  border: none;
+  outline: none;
+
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+
+  padding: 0 25px;
+  font-size: 18px;
+}
+
+.input-group input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.input-group button {
+  width: 220px;
+  border: none;
+  border-radius: 18px;
+
+  background: linear-gradient(45deg, #14B8A6, #0D9488);
+
+  color: white;
+  font-size: 22px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.input-group button:hover {
+  background: linear-gradient(45deg, #0F766E, #14B8A6);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(20, 184, 166, 0.4);
+}
+
+/* ===== DROPDOWNS ===== */
+
+.select-group {
+  display: flex;
+  gap: 25px;
+}
+
+.select-group select {
+  flex: 1;
+  height: 65px;
+
+  padding: 0 20px;
+
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,0.2);
+
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  outline: none;
+
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+/* Dropdown opened items */
+
+.select-group select {
+  flex: 1;
+  height: 65px;
+  padding: 0 20px;
+
+  background: transparent;
+  color: white;
+
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+
+  font-size: 18px;
+  outline: none;
+}
+
+/* Dropdown items */
+.select-group select option {
+  background-color: #11b8a5; /* Teal */
+  color: white;
+}
+
+/* ===== TASK LIST ===== */
+
+.task-list {
+  list-style: none;
+  margin-top: 30px;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 15px;
+  padding: 20px;
+
+  border-radius: 20px;
+
+  background: rgba(255,255,255,.1);
+  backdrop-filter: blur(15px);
+
+  color: white;
+}
+
+.task-list span {
+  font-size: 20px;
+}
+
+.task-list small {
+  display: block;
+  opacity: .8;
+  margin-top: 8px;
+}
+
+.task-list button {
+  border: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-left: 10px;
+  color: white;
+  transition: 0.3s;
+}
+
+.task-list button:first-child {
+  background: #10b981;
+}
+
+.task-list button:first-child:hover {
+  background: #059669;
+}
+
+.task-list button:last-child {
+  background: #ef4444;
+}
+
+.task-list button:last-child:hover {
+  background: #dc2626;
+}
+
+/* ===== COMPLETED TASK ===== */
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+/* ===== PROGRESS TRACKER ===== */
+
+.progress-tracker {
+  margin-top: 20px;
+}
+
+.progress-tracker p {
+  margin-bottom: 10px;
+  color: white;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+
+  background: rgba(255,255,255,0.3);
+
+  border-radius: 10px;
+  overflow: hidden;
+
+  margin-bottom: 20px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #14B8A6;
+  border-radius: 10px;
+
+  transition: width 0.4s ease;
+}
+
+.clear-btn {
+  margin-top: 15px;
+
+  padding: 10px 18px;
+
+  border: none;
+  border-radius: 5px;
+
+  background: #ef4444;
+  color: white;
+
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: #dc2626;
+}
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+
+  .input-group,
+  .select-group {
+    flex-direction: column;
+  }
+
+  .input-group button {
+    width: 100%;
+    height: 60px;
+  }
+
+  .header h1 {
+    font-size: 2.5rem;
+  }
+}
